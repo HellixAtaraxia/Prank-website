@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="description" content="Akses tidak sah terdeteksi. Jangan tutup halaman ini." />
+  <meta property="og:title" content="SYSTEM // SECURE" />
+  <meta property="og:description" content="Akses tidak sah terdeteksi. Jangan tutup halaman ini." />
+  <meta property="og:type" content="website" />
+  <title>SYSTEM // SECURE</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%80%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <noscript>
+    <div class="noscript">Prank ini butuh JavaScript. Aktifkan dulu ya 😅</div>
+  </noscript>
+
+  <!-- ============ PANGGUNG PRANK ============ -->
+  <main class="stage" id="stage">
+    <p class="sr-only">
+      Peringatan untuk pembaca layar: halaman ini adalah prank. Tidak ada peretasan,
+      tidak ada pengambilan data, dan tidak ada akses kamera. Layar PRANK akan muncul
+      otomatis setelah animasi selesai.
+    </p>
+
+    <header class="topbar">
+      <span class="rec"><span class="dot"></span> REC <span id="clock">00:00:00</span></span>
+      <span class="tag">secure shell · 0xDEADBEEF</span>
+    </header>
+
+    <section class="terminal" id="terminal" aria-hidden="true"></section>
+
+    <section class="alert" id="alert" aria-hidden="true">
+      <p class="alert-kicker">access granted · 0x000000</p>
+      <h1 class="glitch" data-text="YOU HAVE BEEN HACKED">YOU HAVE BEEN HACKED</h1>
+      <p class="alert-sub">file · kata sandi · kamera · riwayat chat<span class="blink">_</span></p>
+      <p class="alert-warn">jangan tutup halaman ini<span class="blink">…</span></p>
+    </section>
+
+    <section class="panels" id="panels">
+      <article class="panel">
+        <div class="panel-head"><span>berkas diambil</span><span class="panel-badge">12,4 GB</span></div>
+        <ul class="files" id="fileList"></ul>
+      </article>
+
+      <div class="col">
+        <article class="panel">
+          <div class="panel-head"><span>kamera depan</span><span class="live"><span class="dot"></span>live</span></div>
+          <div class="cam">
+            <canvas id="camCanvas" width="160" height="120"></canvas>
+            <div class="cam-face"><span>wajah panik</span></div>
+            <div class="cam-hint">face tracking: aktif</div>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-head"><span>mengunggah</span><span id="pct">0%</span></div>
+          <div class="bar"><i id="bar"></i></div>
+          <p class="upload-line" id="uploadLine">menghubungi server …</p>
+        </article>
+      </div>
+    </section>
+
+    <footer class="bottombar">
+      <button class="btn-dodge" id="dodge" type="button">TUTUP</button>
+    </footer>
+
+    <div class="scanlines" aria-hidden="true"></div>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+    <div class="flash" aria-hidden="true"></div>
+  </main>
+
+  <div class="dialog-layer" id="dialogLayer" aria-hidden="true"></div>
+  <div class="blackout-msg" id="blackoutMsg" aria-hidden="true"></div>
+
+  <!-- ============ PEMBUKAAN ============ -->
+  <div class="screen reveal hidden" id="reveal" role="dialog" aria-modal="true" aria-labelledby="revealTitle">
+    <div class="reveal-inner" tabindex="-1">
+      <div class="reveal-emoji" aria-hidden="true">😹</div>
+      <h1 id="revealTitle">PRANK!</h1>
+      <p class="reveal-lead">
+        Nggak ada yang diretas. Serius. Nggak ada file, kamera, mikrofon, atau akun yang diakses.
+        Semua yang tadi kamu lihat cuma teks dan animasi di halaman ini.
+      </p>
+
+      <ul class="facts">
+        <li><b>0</b><span>file diambil</span></li>
+        <li><b>0</b><span>kamera diakses</span></li>
+        <li><b>0</b><span>data dikirim</span></li>
+      </ul>
+
+      <div class="reveal-actions">
+        <button class="btn btn-danger" id="againBtn" type="button">🔁 Ulangi</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button">📤 Bagikan</button>
+        <a class="btn btn-ghost" id="leaveBtn" href="https://www.google.com">Keluar</a>
+      </div>
+
+      <p class="reveal-foot">
+        Kalau sempat panik: maaf ya 😅 — itu artinya pranknya berhasil.
+      </p>
+      <p class="reveal-foot small">
+        Tanpa cookie, tanpa analytics, tanpa request keluar. Halaman ini 100% statis.
+      </p>
+    </div>
+    <div class="confetti" id="confetti" aria-hidden="true"></div>
+    <div class="toast" id="toast" role="status"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
